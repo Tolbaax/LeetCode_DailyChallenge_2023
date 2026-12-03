@@ -5725,6 +5725,10 @@
         {
             "day": "02",
             "title": "Smallest String With Swaps"
+        },
+        {
+            "day": "03",
+            "title": "Sort Items by Groups Respecting Dependencies"
         }
     ]
 }
