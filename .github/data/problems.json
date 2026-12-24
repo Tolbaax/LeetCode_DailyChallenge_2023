@@ -5809,6 +5809,10 @@
         {
             "day": "23",
             "title": "Total Appeal of A String"
+        },
+        {
+            "day": "24",
+            "title": "Bulb Switcher"
         }
     ]
 }
