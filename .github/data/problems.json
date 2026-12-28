@@ -5825,6 +5825,10 @@
         {
             "day": "27",
             "title": "Traffic Signal Color"
+        },
+        {
+            "day": "28",
+            "title": "Minimum Lights to Illuminate a Road"
         }
     ]
 }
